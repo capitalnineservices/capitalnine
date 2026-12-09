@@ -606,25 +606,72 @@ textarea {
   gap: 1rem 1.25rem;
 }
 
-.pitch-mark {
-  display: flex;
-  align-items: baseline;
-  gap: 0.35rem;
-  margin: 0;
-  line-height: 0.8;
+.payout-callout {
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
 }
 
-.pitch-mark b {
-  font-size: clamp(2.6rem, 4vw, 3.5rem);
+.payout-badge {
+  min-width: 8.5rem;
+  padding: 0.7rem 1.15rem 0.65rem;
+  border-radius: 1.15rem;
+  background: var(--white);
+  text-align: center;
+  animation: payout-glow 2.4s ease-in-out infinite;
+}
+
+.pitch .payout-time,
+.pitch .payout-word {
+  margin: 0;
+  color: var(--red);
+}
+
+.payout-time {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.28rem;
+  font-family: var(--display);
   font-weight: 800;
+  line-height: 0.85;
+}
+
+.payout-time b {
+  font-size: clamp(2.8rem, 4.2vw, 4.2rem);
   letter-spacing: -0.05em;
 }
 
-.pitch-mark span {
-  font-size: 1.2rem;
-  font-weight: 800;
+.payout-time span {
+  font-size: 1.15rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.payout-word {
+  margin-top: 0.2rem;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.pitch .payout-footnote {
+  margin: 0;
+  color: var(--white);
+  font-size: clamp(0.82rem, 0.7rem + 0.25vw, 1rem);
+  font-weight: 700;
+  text-align: center;
+}
+
+@keyframes payout-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35), 0 10px 22px rgba(0, 0, 0, 0.16);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgba(255, 255, 255, 0.5), 0 0 26px rgba(255, 255, 255, 0.55);
+  }
 }
 
 .section {
@@ -1604,8 +1651,12 @@ textarea {
     scroll-behavior: auto;
   }
 
-  .pin-wave {
+  .pin-wave,
+  .payout-badge {
     animation: none;
+  }
+
+  .pin-wave {
     opacity: 0.45;
     transform: none;
   }
