@@ -12,7 +12,7 @@
   --shadow: 0 18px 50px rgba(176, 5, 0, 0.08);
   --display: "Outfit", "Segoe UI", sans-serif;
   --sans: "Manrope", "Segoe UI", sans-serif;
-  --header: 4.5rem;
+  --header: 4rem;
   --radius: 1.35rem;
   color-scheme: light;
 }
@@ -67,17 +67,17 @@ h3,
 }
 
 h1 {
-  margin-bottom: 0.85rem;
-  font-size: clamp(2.7rem, 10vw, 5.15rem);
+  margin-bottom: 0.55rem;
+  font-size: clamp(2rem, 3.4vw, 3.15rem);
   font-weight: 800;
-  line-height: 0.96;
+  line-height: 0.98;
 }
 
 h2 {
-  margin-bottom: 0.7rem;
-  font-size: clamp(1.85rem, 4vw, 2.7rem);
+  margin-bottom: 0.5rem;
+  font-size: clamp(1.45rem, 2.2vw, 2.05rem);
   font-weight: 700;
-  line-height: 1.08;
+  line-height: 1.12;
 }
 
 h3 {
@@ -103,7 +103,7 @@ textarea {
 }
 
 .container {
-  width: min(1120px, calc(100% - 2rem));
+  width: min(1800px, calc(100% - 1.5rem));
   margin-inline: auto;
 }
 
@@ -404,8 +404,8 @@ textarea {
 }
 
 .hero-open.section {
-  padding-top: 1.1rem;
-  padding-bottom: 1.35rem;
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
 }
 
 .hero-open-copy {
@@ -417,8 +417,8 @@ textarea {
 }
 
 .hero-open h1 {
-  margin-bottom: 0.45rem;
-  font-size: clamp(2.15rem, 4.4vw, 3.45rem);
+  margin-bottom: 0.3rem;
+  font-size: clamp(1.85rem, 2.5vw, 2.7rem);
 }
 
 .hero-open .tagline-2 {
@@ -430,7 +430,25 @@ textarea {
 }
 
 .hero-open .coverage-stat span {
-  font-size: clamp(3.5rem, 8vw, 5.1rem);
+  font-size: clamp(2.7rem, 4.2vw, 3.7rem);
+}
+
+.hero-open .india-map {
+  width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+
+.hero-open .map-card {
+  padding: 0.35rem 0.4rem 0.55rem;
+}
+
+.hero-open .map-caption,
+.hero-open .city-line,
+.hero-open .map-readout {
+  margin-top: 0.25rem;
+  font-size: 0.78rem;
+  line-height: 1.35;
 }
 
 .hero-open .hero-actions {
@@ -596,7 +614,7 @@ textarea {
 }
 
 .pitch-mark b {
-  font-size: clamp(4rem, 12vw, 5.4rem);
+  font-size: clamp(2.6rem, 4vw, 3.5rem);
   font-weight: 800;
   letter-spacing: -0.05em;
 }
@@ -609,7 +627,7 @@ textarea {
 }
 
 .section {
-  padding: 3.2rem 0;
+  padding: 2.15rem 0;
 }
 
 .section-head {
@@ -669,7 +687,7 @@ textarea {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  min-height: 18rem;
+  min-height: 0;
   padding: 1.35rem 1.25rem 1.3rem;
 }
 
@@ -1381,7 +1399,7 @@ textarea {
 
 @media (min-width: 720px) {
   .container {
-    width: min(1120px, calc(100% - 3rem));
+    width: min(1800px, calc(100% - 2.25rem));
   }
 
   .stat-grid,
@@ -1429,12 +1447,34 @@ textarea {
 
 @media (min-width: 980px) {
   .section {
-    padding: 4.8rem 0;
+    padding: 2.6rem 0;
   }
 
   .hero-open.section {
-    padding-top: 1.25rem;
-    padding-bottom: 1.5rem;
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+  }
+
+  .hero-open .coverage-grid {
+    grid-template-columns: auto minmax(22rem, 1fr);
+    align-items: center;
+    justify-content: start;
+  }
+
+  .hero-open .map-card {
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  .hero-open .india-map {
+    width: min(44rem, calc((100dvh - 15.25rem) * 1.08));
+    max-width: 100%;
+  }
+
+  .hero-open .map-caption,
+  .hero-open .city-line,
+  .hero-open .map-readout {
+    max-width: min(44rem, calc((100dvh - 15.25rem) * 1.08));
   }
 
   .hero-open .map-card {
