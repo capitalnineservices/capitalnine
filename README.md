@@ -1,7 +1,7 @@
 # Capitalnine Services
 
-Public website for Capitalnine Services Private Limited, a Hyderabad-incorporated corporate Direct Sales Associate.
+Website for Capitalnine Services Private Limited, a corporate Direct Sales Associate with its head office in Hyderabad.
 
-The site states what the company is — a loan facilitator, not a lender — and lists the registered office, Pune and Mumbai desks, and the loans the company places with banks and NBFCs.
+The page follows the company’s red visiting-card identity and publishes the offices, phone numbers, and mailboxes printed on its stationery. Loan approval stays with the partner bank or NBFC.
 
-Hosted on GitHub Pages from the `main` branch.
+Hosted on GitHub Pages from the `main` branch: https://swatabda024.github.io/capitalnine/

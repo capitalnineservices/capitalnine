@@ -33,12 +33,12 @@ form.addEventListener("submit", (event) => {
   event.preventDefault();
   const data = new FormData(form);
   const name = String(data.get("name") || "").trim();
-  const subject = `Loan enquiry from ${name}`;
+  const subject = `Enquiry from ${name}`;
   const body = [
     `Name: ${name}`,
     `Phone: ${String(data.get("phone") || "").trim()}`,
     `City: ${String(data.get("city") || "").trim()}`,
-    `Loan: ${String(data.get("loan") || "").trim()}`,
+    `About: ${String(data.get("about") || "").trim()}`,
     "",
     String(data.get("message") || "").trim(),
   ].join("\n");
