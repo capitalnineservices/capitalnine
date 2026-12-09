@@ -6,4 +6,4 @@ The front page uses the company’s red and white identity. It keeps the offices
 
 The India map is drawn from Natural Earth 1:50m admin-0 countries (public domain).
 
-Hosted on GitHub Pages from the `main` branch: https://swatabda024.github.io/capitalnine/
+Hosted on GitHub Pages from the `main` branch at https://www.capitalnine.in/ once DNS for that name points at GitHub Pages.
