@@ -403,6 +403,44 @@ textarea {
   padding: 1.4rem 0 0.4rem;
 }
 
+.hero-open.section {
+  padding-top: 1.1rem;
+  padding-bottom: 1.35rem;
+}
+
+.hero-open-copy {
+  order: 1;
+}
+
+.hero-open .map-card {
+  order: 2;
+}
+
+.hero-open h1 {
+  margin-bottom: 0.45rem;
+  font-size: clamp(2.15rem, 4.4vw, 3.45rem);
+}
+
+.hero-open .tagline-2 {
+  margin-bottom: 0.85rem;
+}
+
+.hero-open .coverage-stat {
+  margin-bottom: 0.55rem;
+}
+
+.hero-open .coverage-stat span {
+  font-size: clamp(3.5rem, 8vw, 5.1rem);
+}
+
+.hero-open .hero-actions {
+  margin-top: 1rem;
+}
+
+.hero-open .pills {
+  margin-top: 1rem;
+}
+
 .front {
   display: grid;
   gap: 1.15rem;
@@ -1392,6 +1430,19 @@ textarea {
 @media (min-width: 980px) {
   .section {
     padding: 4.8rem 0;
+  }
+
+  .hero-open.section {
+    padding-top: 1.25rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .hero-open .map-card {
+    order: 1;
+  }
+
+  .hero-open-copy {
+    order: 2;
   }
 
   .front {
