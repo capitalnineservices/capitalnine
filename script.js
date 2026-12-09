@@ -38,6 +38,30 @@ if (year) {
   year.textContent = String(new Date().getFullYear());
 }
 
+const map = document.querySelector(".india-map");
+const mapReadout = document.querySelector("#map-readout");
+if (map) {
+  const pins = [...map.querySelectorAll(".pin")];
+  const showPin = (pin) => {
+    pins.forEach((item) => item.classList.toggle("is-on", item === pin));
+    if (!mapReadout) return;
+    const name = pin.dataset.name || "";
+    const role = pin.dataset.role === "hq" ? "Head office" : pin.dataset.role === "branch" ? "Branch" : "Major city";
+    mapReadout.textContent = `${name} · ${role}`;
+  };
+  pins.forEach((pin) => {
+    pin.addEventListener("click", () => showPin(pin));
+    pin.addEventListener("mouseenter", () => showPin(pin));
+    pin.addEventListener("focus", () => showPin(pin));
+    pin.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        showPin(pin);
+      }
+    });
+  });
+}
+
 document.querySelectorAll("[data-enquiry]").forEach((link) => {
   link.addEventListener("click", () => {
     const select = enquiry?.querySelector("[name=about]");

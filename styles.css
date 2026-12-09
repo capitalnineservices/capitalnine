@@ -786,24 +786,83 @@ textarea {
   stroke-linejoin: round;
 }
 
-.pin-core {
-  fill: var(--white);
-  stroke: #7a0000;
-  stroke-width: 1.6;
+.pin {
+  cursor: pointer;
 }
 
-.pin-ring {
+.pin-hit {
+  fill: transparent;
+}
+
+.pin-halo {
+  fill: #fff;
+}
+
+.pin-core {
+  fill: #ff2a22;
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.pin-office .pin-core {
+  fill: #fff;
+  stroke: #b00000;
+  stroke-width: 2.4;
+}
+
+.pin-dot {
+  fill: #e10600;
+  stroke: none;
+}
+
+.pin-leader {
   fill: none;
-  stroke: var(--white);
-  stroke-width: 1.6;
+  stroke: #fff;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+
+.pin-label-bg {
+  fill: #fff;
+  stroke: #e10600;
+  stroke-width: 1;
+}
+
+.pin-office .pin-label-bg {
+  fill: #b10500;
+  stroke: #fff;
+}
+
+.pin-label-text {
+  fill: #9d0400;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 800;
+  text-anchor: middle;
+}
+
+.pin-office .pin-label-text {
+  fill: #fff;
 }
 
 .pin-wave {
-  fill: var(--white);
+  fill: #ff5a52;
+  stroke: #fff;
+  stroke-width: 1.2;
   opacity: 0;
   transform-box: fill-box;
   transform-origin: center;
-  animation: pin-wave 2.5s ease-out infinite;
+  animation: pin-wave 2.2s ease-out infinite;
+}
+
+.pin.is-on .pin-halo {
+  fill: #fff4f2;
+}
+
+.map-readout {
+  margin: 0.55rem 0.7rem 0;
+  color: var(--red-ink);
+  font-weight: 800;
 }
 
 .map-caption,
@@ -1254,6 +1313,23 @@ textarea {
   background: #ffd0cb;
 }
 
+@media (max-width: 759px) {
+  .pin-leader,
+  .pin-label-bg,
+  .pin-label-text {
+    display: none;
+  }
+
+  .pin.is-on .pin-leader,
+  .pin.is-on .pin-label-bg,
+  .pin.is-on .pin-label-text,
+  .pin:focus-visible .pin-leader,
+  .pin:focus-visible .pin-label-bg,
+  .pin:focus-visible .pin-label-text {
+    display: block;
+  }
+}
+
 @keyframes pin-wave {
   0% {
     transform: scale(0.55);
@@ -1376,7 +1452,7 @@ textarea {
 
   .coverage-grid,
   .split {
-    grid-template-columns: 1.05fr 0.95fr;
+    grid-template-columns: 1.28fr 0.72fr;
     gap: 2.4rem;
   }
 
